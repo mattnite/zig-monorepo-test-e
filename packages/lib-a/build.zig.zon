@@ -1,0 +1,6 @@
+.{
+    .name = .lib_a,
+    .version = "1.0.0",
+    .fingerprint = 0xdeadbeef09,
+    .paths = .{"build.zig.zon", "build.zig", "src"},
+}
